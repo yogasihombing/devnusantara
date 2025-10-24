@@ -1,0 +1,171 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.hero {
+  padding-top: 5.5rem;
+}
+
+.heroContent {
+  max-width: 60rem;
+  display: grid;
+  gap: 1.6rem;
+}
+
+.heroContent h1 {
+  font-size: clamp(2.6rem, 3vw + 1rem, 3.8rem);
+}
+
+.heroContent p {
+  color: var(--color-muted);
+  line-height: 1.7;
+  font-size: 1.15rem;
+  max-width: 48rem;
+}
+
+.missionSection {
+  padding: 0 0 4rem;
+}
+
+.missionCard {
+  padding: 3rem;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, rgba(110, 16, 42, 0.85), rgba(10, 12, 14, 0.95));
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  gap: 1.2rem;
+}
+
+.missionCard::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top right, rgba(255, 255, 255, 0.34), transparent 65%);
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+.missionCard p {
+  position: relative;
+  z-index: 1;
+  font-size: 1.35rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.92);
+  margin: 0;
+}
+
+.valuesSection {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.valueGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.6rem;
+}
+
+.valueCard {
+  padding: 2rem;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.06);
+  display: grid;
+  gap: 1rem;
+  min-height: 220px;
+}
+
+.valueCard h3 {
+  font-size: 1.3rem;
+}
+
+.valueCard p {
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+.timelineSection {
+  padding-bottom: 6rem;
+}
+
+.timeline {
+  position: relative;
+  margin-top: 2.5rem;
+  display: grid;
+  gap: 1.8rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 1.2rem;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, rgba(110, 16, 42, 0.8), rgba(255, 255, 255, 0.1));
+}
+
+.timelineItem {
+  position: relative;
+  padding-left: 3.5rem;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.timelineItem::before {
+  content: '';
+  position: absolute;
+  left: 0.8rem;
+  top: 0.4rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--color-brand);
+  box-shadow: 0 0 0 6px rgba(110, 16, 42, 0.35);
+}
+
+.timelineMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.timelineYear {
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.timelineTitle {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.timelineItem p {
+  margin: 0;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .missionCard {
+    padding: 2.2rem;
+  }
+
+  .timeline::before {
+    left: 0.6rem;
+  }
+
+  .timelineItem {
+    padding-left: 2.8rem;
+  }
+
+  .timelineItem::before {
+    left: 0.3rem;
+  }
+}

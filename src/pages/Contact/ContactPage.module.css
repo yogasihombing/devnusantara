@@ -1,0 +1,187 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.hero {
+  padding-top: 5rem;
+}
+
+.heroCopy {
+  max-width: 58rem;
+  display: grid;
+  gap: 1.4rem;
+}
+
+.heroCopy h1 {
+  font-size: clamp(2.6rem, 3vw + 1rem, 3.6rem);
+}
+
+.heroCopy p {
+  color: var(--color-muted);
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 44rem;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.heroLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0.95rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+.contactSection {
+  padding-bottom: 6rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 2.4rem;
+}
+
+.form {
+  padding: 2.6rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.06);
+  display: grid;
+  gap: 1.4rem;
+}
+
+.form h2 {
+  font-size: 1.8rem;
+}
+
+.form label {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.form span {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.form input,
+.form select,
+.form textarea {
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(0, 0, 0, 0.35);
+  color: var(--color-white);
+  font-family: inherit;
+}
+
+.form input:focus,
+.form select:focus,
+.form textarea:focus {
+  outline: 2px solid rgba(110, 16, 42, 0.6);
+}
+
+.form small {
+  color: #ff9fa8;
+  font-size: 0.8rem;
+}
+
+.submitButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.6rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, var(--color-brand), #9d1f4b);
+  color: var(--color-white);
+  font-weight: 600;
+  box-shadow: 0 20px 36px rgba(110, 16, 42, 0.32);
+}
+
+.submitButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.success {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  background: rgba(86, 206, 120, 0.16);
+  color: #b6f3c7;
+  font-weight: 600;
+}
+
+.sidebar {
+  padding: 2.6rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: linear-gradient(140deg, rgba(110, 16, 42, 0.85), rgba(12, 14, 16, 0.94));
+  display: grid;
+  gap: 1.4rem;
+}
+
+.sidebar h3 {
+  font-size: 1.5rem;
+}
+
+.sidebar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.sidebar li {
+  display: grid;
+  gap: 0.3rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.sidebar strong {
+  font-size: 1rem;
+}
+
+.sidebar span {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.sidebarCta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.2rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: var(--color-white);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .form,
+  .sidebar {
+    padding: 2rem;
+  }
+}

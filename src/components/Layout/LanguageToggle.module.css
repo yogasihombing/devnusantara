@@ -1,0 +1,32 @@
+.wrapper {
+  display: inline-flex;
+  padding: 0.2rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  gap: 0.2rem;
+}
+
+.button {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  color: var(--color-white);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.button:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.active {
+  background: var(--color-brand);
+  color: var(--color-white);
+  box-shadow: 0 6px 16px rgba(110, 16, 42, 0.35);
+}
